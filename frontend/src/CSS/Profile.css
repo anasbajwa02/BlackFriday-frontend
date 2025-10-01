@@ -1,0 +1,24 @@
+.profile-container{
+    color: white;
+    font-weight: 600;
+    position: absolute;
+}
+.profile-ul{
+    display: flex;
+    flex-direction: column;
+   width: 120px;
+   
+
+
+}
+.profile-ul li{
+    width: 100%;
+    border-radius: 5px;
+    background-color:#FC3746 ;
+   padding: 10px;
+}
+.profile-ul li:hover{
+    background-color:#66080E ;
+    transition: 0.3s;
+    
+}

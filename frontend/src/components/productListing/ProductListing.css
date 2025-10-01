@@ -1,0 +1,70 @@
+.product-listing{
+    background-color: black;
+    padding: 80px 0 0 0;
+}
+.info .info1{
+    color: #FF4955;
+justify-content: center;
+display: flex;
+}
+.info .info1 h2{
+font-family: Kaushan Script;
+font-size: 32px;
+}
+.info .info2{
+    display: flex;
+    color: white;
+    padding: 10px 0 0 0;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.info .info2 h2{
+    font-size: 55px;
+}
+.shape{
+    display: flex;
+    padding: 10px 0 0 0;
+    justify-content: center;
+}
+.sh{
+    width:100px;
+    height: 3px;
+    background-color: gray;
+}
+.products{
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    padding: 50px 0 ;
+}
+
+@media screen and (max-width:870px){
+    .info .info1 h2{
+font-family: Kaushan Script;
+font-size: 32px;
+}
+.info .info2 h2{
+    font-size: 36px;
+}
+}
+
+@media screen and (max-width:576px){
+    .info .info1 h2{
+font-family: Kaushan Script;
+font-size: 24px;
+}
+.info .info2 h2{
+    font-size: 30px;
+}
+}
+
+
+@media screen and (max-width:500px){
+    .info .info1 h2{
+font-family: Kaushan Script;
+font-size: 22px;
+}
+.info .info2 h2{
+    font-size: 28px;
+}
+}

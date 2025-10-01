@@ -1,0 +1,20 @@
+.checkoutform-container{
+    max-width: 60%;
+    background-color: rgb(32, 31, 31);
+    padding: 20px 30px;
+    margin: 30px 00 0 0;
+    border-radius: 15px;
+}
+.checkoutform-container h3{
+    font-size: 30px;
+    color:#DC2626 ;
+    margin: 15px 0;
+}
+.checkoutform-container label{
+    font-size: 20px;
+}
+.checkoutform-container input {
+   padding: 5px ;
+   border: none;
+   border-radius: 5px;
+}

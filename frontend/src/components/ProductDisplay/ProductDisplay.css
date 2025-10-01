@@ -1,0 +1,97 @@
+.product-display{
+    display: flex;
+    padding: 20px;
+    background-color: black;
+    color: white;
+    position: relative;
+}
+.image-section,.details{
+    width: 45%;
+}
+.image-section{
+   overflow: hidden;
+}
+.image-section img{
+    width: 80%;
+    object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.image-section:hover img{
+    transform: scale(1.4); 
+}
+
+.product-category{
+    color: rgb(190, 0, 0);
+    font-size: 24px;
+}
+.product-name{
+    color: white;
+    font-size: 40px;
+    margin: 15px 0 0 0;
+    font-weight: 500;
+}
+.pricing{
+    font-size: 30px;
+    margin: 15px 0 0 0;
+    display: flex;
+    font-weight: 400;
+    gap: 20px;
+}
+.old-price{
+    text-decoration: line-through;
+    color: gray;
+}
+
+.description{
+    color:#7F7F7F ;
+    font-size: 20px;
+    margin: 15px 0 0 0;
+    line-height: 1.25;
+    letter-spacing: 1.5px;
+}
+
+.quantity-selector {
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ccc;
+  width: fit-content;
+}
+
+.quantity-selector button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.quantity-selector span {
+  padding: 8px 16px;
+  font-size: 16px;
+  text-align: center;
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+  background-color: white;
+  color: black;
+}
+
+.cart-btn button{
+    padding: 15px 15px;
+     color: white;
+    background-color: #FC3746;
+    border: none;
+    font-size: 18px;
+    font-weight: 400;
+}
+.product-btns{
+      margin: 20px 0 0 0;
+    display: flex;
+    gap: 30px;
+}
+.product-display hr{
+    margin: 50px 0 0 0;
+   
+}

@@ -1,0 +1,256 @@
+.header-container{
+    background: url("/images/main-bg.jpg");
+      background-position: center center;
+       background-size: cover;
+       padding: 0 0 100px 0;
+}
+.header-container .nav-bar{
+ padding: 20px 0 00 0;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+ 
+
+}
+
+.header-container .nav-bar .logo{
+    width: 20%;
+}
+.header-container .nav-bar .logo img{
+    width: 200px;
+}
+.header-container .nav-bar .nav-btns{
+     list-style: none;
+    width: 50%;
+    display: flex;
+     gap: 30px;
+     justify-content: center;
+}
+.header-container .nav-bar ul li:hover{
+    color: #FC3746;
+}
+.header-container .nav-bar ul a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+      font-weight: 500;
+  transition: 0.3s;
+}
+.nav-btns li a.active {
+  border-bottom: 2px solid #FC3746; 
+}
+.header-container .nav-bar .side-btns{
+    position: relative;
+    display: flex;
+    justify-content: end;
+    color:#FC3746 ;
+    font-size: 30px;
+    width: 20%;
+    gap: 15px;
+       
+
+}
+.side-btns{
+    position: relative;
+}
+.login-icon,.cart-icon{
+    color:#FC3746 ;
+    font-size: 30px;
+    width: 20%;
+}
+.cart-icon{
+    position: relative;
+}
+.header-container .header-content .slogan{
+    color: #FC3746;
+     font-family: "Kaushan Script", cursive;
+     font-size: 36px;
+     text-align: center;
+     margin: 100px 0 0 0;
+}
+
+.header-container .header-content .title{
+    color: white;
+    font-size: 70px;
+    font-weight: 800;
+    line-height: 1;
+     transform: scaleY(1.5);
+     text-align: center;
+   margin: 50px;
+     
+}
+.header-container .header-content .title span{
+     color: #FC3746;
+}
+.cart-length{
+    position: absolute;
+    top: 0;
+    right: 20px;
+    padding: 2px;
+    color: white;
+    background-color: #FC3746;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    font-size: 10px;
+    text-align: center;
+    justify-content: center;
+}
+
+.profile-btns{
+    color: white;
+    font-weight: 600;
+    position: absolute;
+    top: 25px;
+    right: 70px;
+    display: none;
+   gap: 0px;
+   /* width: 50px; */
+   padding: 0px;
+   margin: 0px;
+   cursor: pointer;
+
+}
+.profile-ul{
+    display: flex;
+    flex-direction: column;
+   width: 150px;
+   /* gap: 5px; */
+   /* background-color: black; */
+}
+.profile-ul li{
+    width: 100%;
+    border-radius: 5px;
+    background-color:#FC3746 ;
+   padding: 10px;
+   list-style: none;
+   font-size: 14px;
+}
+.profile-ul li:hover{
+    background-color:#66080E ;
+    transition: 0.3s;
+}
+.profile-wrapper:hover .profile-btns{
+   display: block;
+}
+.user-info{
+    font-size: 12px;
+    background-color: black;
+    padding: 10px;
+    border-radius: 5px;
+    color: #FC3746;
+    max-width: 150px;
+    
+}
+.user-info span{
+    color: #6d6b6b;
+        font-family: "Kaushan Script", cursive;
+
+}
+.user-name{
+    color: #b5b2b2;
+    font-weight: 500;
+    font-size: 20px;
+        font-family: "Kaushan Script", cursive;
+
+}
+.hamburger{
+    padding: 20px;
+    display: none;
+}
+.menu-icon{
+    color: #FC3746;
+    font-size: 30px;
+
+
+}
+
+.hamburgur-li{
+    list-style: none;
+    font-size: 14px;
+    color: white;
+    background-color: #FC3746;
+    /* display: block; */
+    width: 100%;
+    padding: 5px 20px;
+    text-align: center;
+    border: 1px solid black;
+    cursor: pointer;
+
+}
+.hamburgur-li a{
+    font-size: 10px;
+    color: white;
+    text-decoration: none;
+}
+.hamburger-unactive{
+    display: none;
+    transition: 0.5s;
+}
+
+/* media screen  */
+
+@media screen and (max-width:1020px){
+    .header-container .header-content .slogan{
+    
+     font-size: 30px;
+     
+    
+}
+
+.header-container .header-content .title{
+    font-size: 50px;
+
+}
+}
+
+
+@media screen and (max-width:770px){
+    .header-container .nav-bar{
+ padding: 20px 20px 0 20px;
+    justify-content: space-between;
+}
+
+.header-container .header-content .slogan{
+     font-size: 24px;
+}
+
+.header-container .header-content .title{
+    font-size: 40px;
+}
+
+.header-container .nav-bar .nav-btns{
+    display: none;
+}
+.hamburger{
+    display: block;
+}
+}
+@media screen and (max-width:576px){
+.header-container .header-content .slogan{
+     font-size: 20px;
+}
+
+.header-container .header-content .title{
+    font-size: 30px;
+}
+}
+@media screen and (max-width:480px){
+
+
+    .header-container .header-content .slogan{
+     font-size: 20px;
+}
+
+.header-container .header-content .title{
+    font-size: 24px;
+}
+.header-container .nav-bar .logo img{
+    width: 150px;
+}
+}
+@media screen and (max-width:380px){
+    .header-container .nav-bar .logo img{
+    width: 100px;
+}
+}

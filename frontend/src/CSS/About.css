@@ -1,0 +1,286 @@
+.body{
+    background-color: black;
+}
+.group-img{
+  display: flex;
+  justify-content: center;
+  padding: 50px 0 0 0;
+}
+.img-box-about{
+    background-image: url("/images/about/meeting.jpg");
+    width: 90%;
+    height: 400px;
+    background-size: cover;
+    background-attachment: fixed
+}
+.our-details{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 30px 0 30px 0;
+}
+.our-story,.our-journey{
+    width: 40%;
+    line-height: 1;
+    padding: 50px 0 0 0;
+}
+.our-story .st1{
+    color: #FC3746;
+    font-family: Kaushan Script;
+    font-weight: 600;
+    font-size: 28px;
+}
+.our-story .st2{
+    color: white;
+    font-size: 48px;
+    padding: 20px 0 0 0;
+    line-height: 1.5;
+    font-weight: 700;
+}
+.our-story .st2 span{
+    color: #FC3746;
+}
+.jr1{
+    color: white;
+    font-weight: 600;
+    line-height: 1.5;
+}
+.jr2{
+    color: white;
+    padding: 30px 0 00 0;
+    width: 100%;
+    line-height: 1.3;
+}
+.our-goal{
+    display: flex;
+    justify-content: center;
+}
+.goal-img{
+    /* margin: 30px 0 0 0; */
+    background-image: url("/images/about/sale.jpg");
+    background-size: cover;  
+      width: 90%;
+ 
+}
+.goal-img h2{
+    color: white;
+    text-align: center;
+    padding: 200px 0 0 0;
+    font-weight: 700;
+}
+.gol1{
+    display: flex;
+    justify-content: center;
+    padding: 30px 0 220px 0 ;
+}
+.goal-img h3{
+    color: white ; 
+    font-size: 28px;
+    font-weight: 500;
+    width: 70%;
+    text-align: center;
+      font-family: Kaushan Script;
+
+}
+.valu-text{
+    width: 40%;
+ }
+.vlt1,.vlt2,.vlt3{
+    color: white;
+    padding: 20px 0 0 0;
+}
+.vlt1{
+    color: #FC3746;
+}
+.vlt1 h2{
+    font-family: Kaushan Script;
+    font-size: 28px;
+}
+.vlt2{ 
+    font-size: 36px;
+}
+.vlt3{
+    font-size: 22px;
+}
+.valu-img{
+    width: 40%;
+}
+.valu-img .img-box{
+    width: 100%;
+    background-image: url("/images/about/people.jpg");
+    height: 500px;
+    background-attachment: local;
+    background-size: cover;
+}
+.our-values{
+    display: flex;
+    justify-content: space-around;
+    padding: 200px 0 200px 0;
+}
+
+.text-por{
+    width: 35%;
+    padding: 20px 0 0 0;
+}
+.text-por .wtxt1{
+    color:#FC3746;
+    font-size: 24px;
+}
+.text-por .wtxt1 h2{
+    font-family: Kaushan Script;
+}
+.text-por .wtxt2{
+    color: white;
+    width: 100%;
+    font-size: 42px;
+    line-height: 1;
+    padding: 30px 0 0 0;
+}
+.text-por-sh{
+    width:50%;
+    border-radius: 10px;
+    margin: 20px 0 0 0;
+    height: 5px;
+    background-color: #FC3746;
+} 
+.icons-part1,.icons-part2{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.icon-por{
+    width: 50%;
+}
+.why-us{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 0 0 100px 0;
+    width: 100%;
+}
+.icn{
+    color: white;
+    font-size: 48px;
+}
+.icn-nm h2{
+    color: white;
+    font-size: 22px;
+}
+.icn-dtl{
+    color: white;
+    padding: 10px 0 30px 0;
+}
+.icn-dtl h3{
+    font-size: 18px;
+    font-weight: 400;
+}
+.icon1,.icon2,.icon3,.icon4{
+    width: 40%;
+}
+
+@media screen and (max-width:950px){
+    .our-details{
+    
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px 0 30px 0;
+}
+.our-story,.our-journey{
+    width: 90%;
+    line-height: 1;
+    padding: 50px 0 0 0;
+}
+
+
+.vlt1 h2{
+    font-family: Kaushan Script;
+    font-size: 28px;
+}
+.vlt2{ 
+    font-size: 30px;
+}
+.vlt3{
+    font-size: 18px;
+}
+
+
+
+
+}
+
+@media screen and (max-width:770px){
+.vlt1 h2{
+    font-family: Kaushan Script;
+    font-size: 20px;
+}
+.vlt2{ 
+    font-size: 24px;
+}
+.vlt3{
+    font-size: 16px;
+}
+
+
+.text-por{
+    width: 35%;
+}
+.text-por .wtxt1{
+    font-size: 20px;
+}
+
+.text-por .wtxt2{
+    
+    font-size: 24px;
+    line-height: 1.5;
+}
+ 
+
+.icn{
+    font-size: 22px;
+}
+.icn-nm h2{
+    font-size: 20px;
+}
+
+.icn-dtl h3{
+    font-size: 12px;
+}
+
+
+}
+
+
+@media screen and (max-width:600px){
+    .our-values{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 200px 0 200px 0;
+    flex-direction: column;
+    gap: 100px;
+
+}
+
+.valu-text{
+    width: 80%;
+    
+ }
+ .valu-img{
+    width: 80%;
+ }
+
+ .why-us{
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 100px;
+   
+}
+.icon-por{
+    width: 80%;
+}
+.text-por{
+    width: 80%;
+}
+}

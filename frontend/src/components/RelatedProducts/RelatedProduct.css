@@ -1,0 +1,16 @@
+.related-products-conatiner{
+    display: flex;
+    background-color: black;
+    color: white;
+    justify-content: space-around;
+    flex-direction: column;
+    padding: 20px;
+}
+.related-products-conatiner h2{
+    font-size: 36px;
+}
+.related-products{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}

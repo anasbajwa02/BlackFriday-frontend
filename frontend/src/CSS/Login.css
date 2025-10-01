@@ -1,0 +1,80 @@
+.form-container{
+    background: url("/images/main-bg.jpg");
+    background-size: cover;
+    position: relative;
+    height: 90vh  ;
+}
+.logo-section{
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.logo-section .logo img{
+    width: 200px;
+}
+.logout-btn button{
+    background-color: #FC3746;
+    color: rgb(224, 220, 220);
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.forms{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+
+}
+.registration-form{
+    width: 40%;
+}
+.login-form{
+    width: 40%;
+}
+.form-container h3 , .form-container h4{
+    display: inline;
+}
+.form-container h3{
+    color: white;
+    font-size: 24px;
+}
+.form-container h4{
+    font-size: 48px;
+  
+}
+.form-container h3 span{
+color: #FC3746;
+font-size: 30px;
+ font-family: "Kaushan Script", cursive;
+}
+.form-container p{
+    color: white;
+}
+.form-container input{
+border: none;
+padding: 0px 20px;
+border-radius: 10px;
+}
+.form-container input[type="submit"]{
+  background-color: #FC3746;
+  color: white;
+  width: 200px;
+  font-size: 18px;
+  font-weight: 500;
+  
+}
+
+.user-message{
+color: white;
+background-color: #FC3746;
+padding: 30px;
+border-radius: 10px;
+position: absolute;
+top: 10px;
+right: 40%;
+}
+
+

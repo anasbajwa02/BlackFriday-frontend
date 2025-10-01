@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+     font-family: "Roboto", sans-serif;
+     box-sizing: border-box;
+}
+::-webkit-scrollbar{
+    width: 8px;
+}
+::-webkit-scrollbar-track{
+    background-color: #444444;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #FC3746;
+}
+button{
+    cursor: pointer;
+    color: white;
+}
+body{
+    background-color: black;
+}

@@ -1,0 +1,144 @@
+.sl2-cnt1{
+color: #FC3746;
+font-size:32px ;
+font-family: Kaushan Script;
+padding: 0 0 10px 0;
+}
+.sl2-cnt2{
+    color: white;
+    font-size: 48px;
+    width: 420px;
+    line-height: 1;
+    letter-spacing: 1px;
+    font-weight: 800;
+padding: 0 0 10px 0;
+
+}
+.sl2-cnt3{
+    color: white;
+    font-size:20px;
+padding: 0 0 10px 0;
+    width: 420px;
+}
+.sale2-btn button{
+    width: 170px;
+    height: 50px;
+    background-color: #FC3746;
+    border: none;
+}
+.sale2-btn button:hover{
+    background-color: #66080e;
+}
+.sale2-btn button a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    font-weight: 600;   
+     font-family:Roboto Condensed;
+}
+.sale2{
+    background-color: black;
+    padding: 30px 70px;
+    display: flex;
+    justify-content: space-between;
+}
+.sl2-cnt2{
+    font-size: 55px;
+    line-height: 1.2;
+    margin: 10px 0 0 0;
+    width: 550px;
+}
+.sl2-cnt2 span{
+    color: #FC3746;
+}
+.sl2-cnt3{
+    width: 520px;
+    margin: 10px 0 0 0;
+    color: whitesmoke;
+}
+.sale2-btn{
+    padding: 10px 0 0 0px;
+}
+
+.sale2-images .img1{
+width: 500px;
+}
+
+
+
+
+@media screen and (max-width:1250px){
+
+    .sl2-cnt1{
+font-size:30px ;
+}
+.sl2-cnt2{
+    font-size: 40px;
+}
+.sl2-cnt3{
+    font-size:16px;
+}
+
+.sale2-images .img1{
+width: 400px;
+}
+
+
+
+}
+
+
+
+@media screen and (max-width:1100px){
+
+
+
+
+.sale2-images .img1{
+width: 350px;
+}
+
+}
+
+
+@media screen and (max-width:992px){
+
+.sale2{
+    background-color: black;
+    padding: 30px 70px;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+}
+
+
+@media screen and (max-width:768px){
+
+    .sl2-cnt1{
+font-size:28px ;
+}
+.sl2-cnt2{
+    font-size: 36px;
+}
+.sl2-cnt3{
+    font-size:14px;
+}
+}
+
+
+@media screen and (max-width:480px){
+
+    .sl2-cnt1{
+font-size:24px ;
+}
+.sl2-cnt2{
+    font-size: 28px;
+}
+.sl2-cnt3{
+    font-size:12px;
+}
+}
+

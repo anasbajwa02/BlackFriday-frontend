@@ -1,0 +1,93 @@
+.sale4{
+    width: 100%;
+    height: 600px;
+    background-image: url("/images/home/black.jpg");
+    background-position:center center;
+    background-size: cover;
+    padding-top: 0px;
+}
+.t1,.t2,.t3{
+display: flex;
+justify-content: center;
+}
+.t1{
+    padding:100px 0 0 0;
+}
+.t2,.t3{
+    padding: 20px 0 0 0;
+}
+.t1 h3{
+    color: #FC3746;
+    font-size: 36px;
+    font-family: Kaushan Script;
+}
+.t2 h3{
+    font-size: 55px;
+    width: 60%;
+    color: white;
+    text-align: center;
+}
+.t2 h3 span{
+    color: #FC3746;
+}
+.t3 p{
+    color: white;
+    width: 40%;
+    text-align: center;
+    font-size: 22px;
+}
+.sale4-btn{
+  display: flex;
+  justify-content: center;
+  padding: 30px 0 50px 0 ;
+}
+.sale4-btn button{
+    width: 170px;
+    height: 50px;
+    background-color: #FC3746;
+    border: none;
+}
+.sale4-btn button:hover{
+    background-color: #66080e;
+}
+.sale4-btn button a {
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    font-weight: 600;  
+      font-family:Roboto Condensed;
+
+}
+@media screen and (max-width:1050px){
+    .sale4-btn{
+  display: flex;
+  justify-content: center;
+  padding: 30px 0 100px 0 ;
+}
+.t2 h3{
+    font-size: 45px;
+    width: 60%;
+    color: white;
+    text-align: center;
+}
+.t3 p{
+    color: white;
+    width: 50%;
+    text-align: center;
+    font-size: 16px;
+}
+}
+@media screen and (max-width:770px){
+    .t2 h3{
+    font-size: 35px;
+    width: 80%;
+    color: white;
+    text-align: center;
+}
+.t3 p{
+    color: white;
+    width: 70%;
+    text-align: center;
+    font-size: 14px;
+}
+}
