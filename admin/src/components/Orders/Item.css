@@ -1,0 +1,11 @@
+.item-container{
+    display: flex;
+   justify-content: space-around;
+   width: 100%;
+}
+.single-item{
+    /* padding: 20px; */
+}
+.single-item h3{
+    margin: 10px 0;
+}
